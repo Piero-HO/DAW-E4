@@ -1,0 +1,13 @@
+# Compilados
+**/target/
+*.class
+
+# IntelliJ
+**/.idea/
+*.iml
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
