@@ -246,6 +246,6 @@ DAW-E4/
 
 ## 👤 Autor
 
-**Harold** — Desarrollo de Aplicaciones Web (DAW), Tecsup
+**Piero** — Desarrollo de Aplicaciones Web (DAW), Tecsup
 GitHub: [@Piero-HO](https://github.com/Piero-HO)
 Repositorio: [DAW-E4](https://github.com/Piero-HO/DAW-E4)
